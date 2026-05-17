@@ -30,3 +30,7 @@ This file tracks course progress and implementation milestones during the Cross-
 - Tested Hot Reload
 - Updated app title to verify correct project
 - Committed progress to GitHub
+
+- Added first working Flutter codelab UI
+- Implemented random word generator
+- Tested Hot Restart and emulator updates
