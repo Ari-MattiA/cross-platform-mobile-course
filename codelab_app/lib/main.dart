@@ -63,39 +63,72 @@ class MyHomePage extends StatelessWidget {
     }
 
     return Scaffold(
-      body: Center(
-        child: Column(
-          mainAxisAlignment: MainAxisAlignment.center,
+  appBar: AppBar(
+    title: Text('Codelab App'),
+    actions: [
+      IconButton(
+        icon: Icon(Icons.favorite),
+        onPressed: () {
+          Navigator.of(context).push(
+            MaterialPageRoute(
+              builder: (context) {
+                var favorites = appState.favorites;
+
+                return Scaffold(
+                  appBar: AppBar(
+                    title: Text('Favorites'),
+                  ),
+                  body: ListView(
+                    children: [
+                      for (var pair in favorites)
+                        ListTile(
+                          leading: Icon(Icons.favorite),
+                          title: Text(pair.asLowerCase),
+                        ),
+                    ],
+                  ),
+                );
+              },
+            ),
+          );
+        },
+      ),
+    ],
+  ),
+
+  body: Center(
+    child: Column(
+      mainAxisAlignment: MainAxisAlignment.center,
+      children: [
+        BigCard(pair: pair),
+
+        SizedBox(height: 10),
+
+        Row(
+          mainAxisSize: MainAxisSize.min,
           children: [
-            BigCard(pair: pair),
+            ElevatedButton.icon(
+              onPressed: () {
+                appState.toggleFavorite();
+              },
+              icon: Icon(icon),
+              label: Text('Like'),
+            ),
 
-            SizedBox(height: 10),
+            SizedBox(width: 10),
 
-            Row(
-              mainAxisSize: MainAxisSize.min,
-              children: [
-                ElevatedButton.icon(
-                  onPressed: () {
-                    appState.toggleFavorite();
-                  },
-                  icon: Icon(icon),
-                  label: Text('Like'),
-                ),
-
-                SizedBox(width: 10),
-
-                ElevatedButton(
-                  onPressed: () {
-                    appState.getNext();
-                  },
-                  child: Text('Next'),
-                ),
-              ],
+            ElevatedButton(
+              onPressed: () {
+                appState.getNext();
+              },
+              child: Text('Next'),
             ),
           ],
         ),
-      ),
-    );
+      ],
+    ),
+  ),
+);
   }
 }
 
