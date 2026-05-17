@@ -6,7 +6,7 @@
 
 
 
-Student: Airi Ahha
+Student: Ari-Matti Ahapainen
 
 Technology: Flutter + Dart
 
