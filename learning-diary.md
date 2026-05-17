@@ -86,3 +86,59 @@ No major problems occurred during L1.
 
 Install Flutter, configure the environment, and create the first project.
 
+
+
+\# L2 – Flutter Setup \& Development Environment
+
+
+
+\## Completed checklist
+
+
+
+\- \[x] Installed Flutter SDK
+
+\- \[x] Installed Android SDK
+
+\- \[x] Created Android emulator
+
+\- \[x] Ran flutter doctor
+
+\- \[x] Tested development environment
+
+\- \[x] Explored debugging tools
+
+\- \[x] Tested Hot Reload
+
+
+
+\## Progress summary
+
+
+
+During L2 I installed the Flutter development environment, configured Android Studio and Android SDK, and created an Android emulator for testing.
+
+
+
+I successfully ran `flutter doctor` to verify the environment and launched the first Flutter application on the emulator.
+
+
+
+I also tested Flutter debugging features such as Hot Reload and became familiar with development tools.
+
+
+
+\## Problems encountered
+
+
+
+Flutter SDK path configuration initially caused issues and Android SDK command-line tools were missing. These problems were solved by correcting the SDK path and installing required Android tools.
+
+
+
+\## Next steps
+
+
+
+Next I will study Dart language fundamentals and begin building application components.
+
