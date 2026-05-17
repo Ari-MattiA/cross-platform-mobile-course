@@ -22,7 +22,11 @@ This file tracks course progress and implementation milestones during the Cross-
 - Tested Hot Reload
 - Explored debugging tools
 
-## Next Steps
+## L3 – Flutter Codelab
 
-- Study Dart language fundamentals
-- Continue application development
+- Started Google Flutter Codelab
+- Created codelab_app project
+- Ran application on Android emulator
+- Tested Hot Reload
+- Updated app title to verify correct project
+- Committed progress to GitHub
