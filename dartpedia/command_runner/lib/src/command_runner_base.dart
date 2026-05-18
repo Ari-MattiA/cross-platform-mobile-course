@@ -1,9 +1,13 @@
+import 'dart:async';
 import 'dart:collection';
 import 'dart:io';
 
 import 'arguments.dart';
+import 'exceptions.dart';
 
 class CommandRunner {
+  CommandRunner({this.onError});
+
   final Map<String, Command> _commands =
       <String, Command>{};
 
@@ -15,18 +19,31 @@ class CommandRunner {
         },
       );
 
+  FutureOr<void> Function(Object)?
+      onError;
+
   Future<void> run(
     List<String> input,
   ) async {
-    final ArgResults results =
-        parse(input);
+    try {
+      final ArgResults results =
+          parse(input);
 
-    if (results.command != null) {
-      Object? output =
-          await results.command!
-              .run(results);
+      if (results.command != null) {
+        Object? output =
+            await results.command!
+                .run(results);
 
-      print(output.toString());
+        print(output.toString());
+      }
+    } on Exception catch (
+      exception
+    ) {
+      if (onError != null) {
+        onError!(exception);
+      } else {
+        rethrow;
+      }
     }
   }
 
@@ -42,10 +59,28 @@ class CommandRunner {
   ArgResults parse(
     List<String> input,
   ) {
-    var results = ArgResults();
+    ArgResults results =
+        ArgResults();
 
-    results.command =
-        _commands[input.first];
+    if (input.isEmpty) {
+      return results;
+    }
+
+    if (_commands.containsKey(
+      input.first,
+    )) {
+      results.command =
+          _commands[input.first];
+
+      input =
+          input.sublist(1);
+    } else {
+      throw ArgumentException(
+        'The first word of input must be a command.',
+        null,
+        input.first,
+      );
+    }
 
     return results;
   }
