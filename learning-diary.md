@@ -72,3 +72,11 @@ This file tracks course progress and implementation milestones during the Cross-
 - Practiced Future, async and await
 - Implemented delayed asynchronous task
 - Explored asynchronous execution flow
+
+## L3 – Dart API Exercises
+
+- Added HTTP package dependency
+- Practiced async HTTP requests
+- Integrated Wikipedia REST API
+- Fetched article data from external source
+- Explored JSON responses
