@@ -44,3 +44,17 @@ This file tracks course progress and implementation milestones during the Cross-
 - Added responsive layout using LayoutBuilder
 - Tested shared state management with Provider
 - Completed Flutter Codelab first app tutorial
+
+## L3 – Dart Language Basics
+
+- Started Dart tutorial exercises
+- Practiced basic Dart syntax
+- Learned variables, functions and classes
+- Explored object-oriented programming features
+
+## L3 – Dart Tutorial Progress
+
+- Verified Dart SDK installation
+- Created first Dart CLI project
+- Explored Dart command line tools
+- Started hands-on Dart tutorial exercises
