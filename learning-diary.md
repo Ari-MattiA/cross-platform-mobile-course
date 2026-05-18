@@ -58,3 +58,12 @@ This file tracks course progress and implementation milestones during the Cross-
 - Created first Dart CLI project
 - Explored Dart command line tools
 - Started hands-on Dart tutorial exercises
+
+## L3 – Dart Tutorial Progress
+
+- Created first Dart CLI project
+- Modified first Dart program
+- Added command handling using arguments
+- Implemented version and help commands
+- Practiced conditional logic and interactivity
+
