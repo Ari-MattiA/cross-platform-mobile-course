@@ -34,3 +34,13 @@ This file tracks course progress and implementation milestones during the Cross-
 - Added first working Flutter codelab UI
 - Implemented random word generator
 - Tested Hot Restart and emulator updates
+
+## L3 – Flutter Codelab Continued
+
+- Added BigCard widget for improved UI
+- Implemented Like button and favorites functionality
+- Added Favorites page
+- Implemented NavigationRail navigation
+- Added responsive layout using LayoutBuilder
+- Tested shared state management with Provider
+- Completed Flutter Codelab first app tutorial
