@@ -67,3 +67,8 @@ This file tracks course progress and implementation milestones during the Cross-
 - Implemented version and help commands
 - Practiced conditional logic and interactivity
 
+## L3 – Dart Async Programming
+
+- Practiced Future, async and await
+- Implemented delayed asynchronous task
+- Explored asynchronous execution flow

@@ -1,23 +1,12 @@
-const version = '1.0.0';
+Future<String> fetchMessage() async {
+  await Future.delayed(Duration(seconds: 2));
+  return 'Hello from async Dart!';
+}
 
-void main(List<String> arguments) {
-  if (arguments.isEmpty) {
-    print('Welcome to Dartpedia!');
-    print('Try: dart run version');
-    return;
-  }
+void main() async {
+  print('Loading...');
 
-  if (arguments[0] == 'version') {
-    print('Dartpedia version: $version');
-    return;
-  }
+  var message = await fetchMessage();
 
-  if (arguments[0] == 'help') {
-    print('Available commands:');
-    print('version - show app version');
-    print('help - show help');
-    return;
-  }
-
-  print('Unknown command.');
+  print(message);
 }
