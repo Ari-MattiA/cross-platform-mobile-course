@@ -80,3 +80,30 @@ This file tracks course progress and implementation milestones during the Cross-
 - Integrated Wikipedia REST API
 - Fetched article data from external source
 - Explored JSON responses
+
+L6 – App Architecture
+
+Tutustuin Flutterin arkkitehtuurimalliin ja MVVM-ajatteluun. Yritin käyttää Flutterin compass_app-esimerkkiprojektia, mutta Windows-ympäristössä sample-repositoryn kloonaaminen epäonnistui pitkien iOS-tiedostopolkujen vuoksi.
+
+Tästä huolimatta analysoin oman sovellukseni rakennetta ja jaoin sen loogisiin kerroksiin:
+
+Flutter App
+│
+├── UI Layer
+│   ├── GeneratorPage
+│   ├── FavoritesPage
+│   ├── UserProfileCard
+│   └── ApiPostCard
+│
+├── State Layer
+│   └── MyAppState
+│
+├── Networking Layer
+│   └── HTTP POST
+│
+└── Data Layer
+    ├── favorites
+    └── userName
+
+Mitä opin:
+Opin erottamaan käyttöliittymän, sovellustilan ja verkkoliikenteen omiin vastuisiin. Ymmärsin, että selkeä kerrosrakenne helpottaa sovelluksen ylläpitoa ja laajentamista.
