@@ -87,22 +87,13 @@ This file tracks course progress and implementation milestones during the Cross-
 
 
 * Studied Flutter architecture concepts and MVVM approach
-* 
 * Attempted to use Flutter compass\_app sample project
-* 
 * Encountered Windows file path limitations during repository cloning
-* 
 * Analyzed application structure and responsibilities
-* 
 * Designed layered application architecture
-* 
 * Separated UI into reusable widget components
-* 
 * Centralized shared state using MyAppState
-* 
 * Used Provider + ChangeNotifier for state management
-* 
 * Separated HTTP functionality from UI logic
-* 
 * Designed architecture for future extensibility
 
