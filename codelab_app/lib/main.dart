@@ -29,6 +29,13 @@ class MyAppState extends ChangeNotifier {
   var current = WordPair.random();
   var favorites = <WordPair>[];
 
+  String userName = 'Guest';
+
+  void updateUserName(String newName) {
+    userName = newName;
+    notifyListeners();
+  }
+
   void getNext() {
     current = WordPair.random();
     notifyListeners();
@@ -127,6 +134,7 @@ class GeneratorPage extends StatelessWidget {
       child: Column(
         mainAxisAlignment: MainAxisAlignment.center,
         children: [
+	const UserProfileCard(),
           BigCard(pair: pair),
           const SizedBox(height: 10),
           Row(
@@ -160,16 +168,20 @@ class FavoritesPage extends StatelessWidget {
     var appState = context.watch<MyAppState>();
 
     if (appState.favorites.isEmpty) {
-      return const Center(
-        child: Text('No favorites yet.'),
+      return Center(
+        child: Text(
+          'No favorites yet for ${appState.userName}.',
+        ),
       );
     }
 
     return ListView(
       children: [
-        const Padding(
-          padding: EdgeInsets.all(20),
-          child: Text('You have saved the following favorites:'),
+        Padding(
+          padding: const EdgeInsets.all(20),
+          child: Text(
+            'Favorites saved by ${appState.userName}:',
+          ),
         ),
         for (var pair in appState.favorites)
           ListTile(
@@ -204,6 +216,46 @@ class BigCard extends StatelessWidget {
         child: Text(
           pair.asLowerCase,
           style: style,
+        ),
+      ),
+    );
+  }
+}
+
+class UserProfileCard extends StatelessWidget {
+  const UserProfileCard({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    var appState = context.watch<MyAppState>();
+
+    return Card(
+      margin: const EdgeInsets.all(16),
+      child: Padding(
+        padding: const EdgeInsets.all(16),
+        child: Column(
+          children: [
+            const Text(
+              'Shared user state',
+              style: TextStyle(
+                fontWeight: FontWeight.bold,
+              ),
+            ),
+            const SizedBox(height: 8),
+            Text('Current user: ${appState.userName}'),
+            const SizedBox(height: 8),
+            TextField(
+              decoration: const InputDecoration(
+                labelText: 'Update user name',
+                border: OutlineInputBorder(),
+              ),
+              onChanged: (value) {
+                appState.updateUserName(
+                  value.isEmpty ? 'Guest' : value,
+                );
+              },
+            ),
+          ],
         ),
       ),
     );
