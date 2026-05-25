@@ -82,7 +82,7 @@ This file tracks course progress and implementation milestones during the Cross-
 
 
 
-\## L6 – App Architecture
+## L6 – App Architecture
 
 
 
