@@ -97,3 +97,149 @@ This file tracks course progress and implementation milestones during the Cross-
 * Separated HTTP functionality from UI logic
 * Designed architecture for future extensibility
 
+
+
+
+
+\###L7 – Testing
+
+What I implemented
+
+
+
+I implemented unit tests and widget tests for my Flutter application.
+
+
+
+The unit tests verified:
+
+
+
+Updating the shared user name
+
+Generating a new word pair
+
+
+
+The widget test verified:
+
+
+
+UserProfileCard updates the shared application state correctly
+
+User interface updates after user input
+
+What I learned
+
+
+
+I learned how to create and run Flutter tests using the flutter test command.
+
+
+
+Testing helps verify application behavior and reduces the risk of introducing bugs when modifying existing code.
+
+
+
+\###L8 – Platform-Specific Features \& Native Code Integration
+
+What I implemented
+
+
+
+I experimented with Rust integration using the flutter\_rust\_bridge package.
+
+
+
+Rust was installed successfully and the Flutter-Rust bridge setup process was started.
+
+
+
+During the experiment, the build process failed because the required MSVC linker tools were missing from the Windows environment.
+
+
+
+What I learned
+
+
+
+I learned that native code integration requires additional platform-specific build tools.
+
+
+
+Flutter applications can communicate with native code through FFI (Foreign Function Interface), allowing access to platform-specific functionality and high-performance libraries.
+
+
+
+Native code can be useful when:
+
+
+
+Accessing platform-specific APIs
+
+Using existing native libraries
+
+Performing performance-critical calculations
+
+Integrating hardware-specific features
+
+\###L9 – Deployment and Release Build Testing
+
+What I implemented
+
+
+
+I researched the deployment process for both Google Play Store and Apple App Store.
+
+
+
+I also attempted to run the Flutter application in release mode using:
+
+
+
+flutter run --release
+
+
+
+The release build started successfully, but the build process failed because of a Windows file-locking issue in the Gradle build directory.
+
+
+
+What I learned
+
+
+
+I learned that release builds differ significantly from debug builds.
+
+
+
+Debug Mode
+
+Includes debugging tools
+
+Supports Hot Reload
+
+Designed for development
+
+Release Mode
+
+Optimized for performance
+
+Does not include debugging features
+
+Intended for production use
+
+
+
+I also learned that application deployment requires:
+
+
+
+Code signing
+
+Store-specific requirements
+
+Developer accounts
+
+Application review processes
+
