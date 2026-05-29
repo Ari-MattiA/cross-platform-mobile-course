@@ -101,7 +101,7 @@ This file tracks course progress and implementation milestones during the Cross-
 
 
 
-\###L7 – Testing
+## L7 – Testing
 
 What I implemented
 
@@ -141,7 +141,11 @@ Testing helps verify application behavior and reduces the risk of introducing bu
 
 
 
-\###L8 – Platform-Specific Features \& Native Code Integration
+
+
+## L8 – Platform-Specific Features \& Native Code Integration
+
+
 
 What I implemented
 
@@ -183,7 +187,13 @@ Performing performance-critical calculations
 
 Integrating hardware-specific features
 
-\###L9 – Deployment and Release Build Testing
+
+
+
+
+## L9 – Deployment and Release Build Testing
+
+
 
 What I implemented
 
@@ -213,7 +223,9 @@ I learned that release builds differ significantly from debug builds.
 
 
 
-Debug Mode
+## Debug Mode
+
+
 
 Includes debugging tools
 
