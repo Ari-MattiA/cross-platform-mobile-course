@@ -222,7 +222,7 @@ This file tracks course progress and implementation milestones during the Cross-
 * Researched Google Play Store deployment process
 * Researched Apple App Store deployment process
 * Attempted Flutter release build
-* Tested flutter run --release
+* Tested release build using flutter run --release
 * Compared debug and release modes
 * Learned about code signing and deployment requirements
 * Encountered Windows build environment issues
