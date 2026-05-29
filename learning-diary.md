@@ -82,6 +82,84 @@ This file tracks course progress and implementation milestones during the Cross-
 
 
 
+
+
+## L4 – Widgets, Layouts and State
+
+
+
+Implemented shared application state using MyAppState
+
+
+
+Stored user information centrally in application state
+
+
+
+Used ChangeNotifier and notifyListeners() for UI updates
+
+
+
+Connected user input to shared application state
+
+
+
+Displayed shared user data across multiple views
+
+
+
+Practiced state management using Provider
+
+
+
+Learned how state can be shared between different widgets
+
+
+
+Improved understanding of Flutter widget hierarchy
+
+
+
+
+
+## L5 – Async Programming \& HTTP
+
+
+
+Implemented HTTP POST requests in Flutter
+
+
+
+Added networking functionality using the http package
+
+
+
+Sent user-generated data to an external REST API
+
+
+
+Used async and await for asynchronous operations
+
+
+
+Implemented error handling with try/catch
+
+
+
+Practiced working with external APIs
+
+
+
+Learned how to keep the UI responsive during network operations
+
+
+
+Explored asynchronous data flow in Flutter applications
+
+
+
+
+
 ## L6 – App Architecture
 
 
