@@ -6,7 +6,7 @@ Flutter + Dart course repository.
 
 
 
-Contents:
+\##Contents:
 
 
 
@@ -20,7 +20,7 @@ Contents:
 
 
 
-Final application requirements:
+\##Final application requirements:
 
 
 
@@ -42,7 +42,7 @@ Final application requirements:
 
 
 
-Technologies
+\##Technologies
 
 
 
