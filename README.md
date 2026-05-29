@@ -40,3 +40,21 @@ Final application requirements:
 
 \- Widget tests
 
+
+
+Technologies
+
+
+
+\- Flutter
+
+\- Dart
+
+\- Provider (state management)
+
+\- HTTP package
+
+\- Android Emulator
+
+\- Git \& GitHub
+
