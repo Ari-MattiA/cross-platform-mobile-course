@@ -1,60 +1,47 @@
-\# Cross-Platform Mobile Application Development
+# Cross-Platform Mobile Application Development
 
+Flutter and Dart course project developed as part of the Cross-Platform Mobile Application Development course.
 
+## Project Overview
 
-Flutter + Dart course repository.
+This project demonstrates the development of a Flutter application using modern mobile development practices. The application includes multiple screens, state management, API communication, user input handling, testing, and platform-specific experimentation.
 
+## Features
 
+* Multiple application screens
+* Shared application state using Provider
+* User profile management
+* HTTP API integration
+* Error handling and asynchronous operations
+* Unit tests
+* Widget tests
+* Git-based version control
 
-\##Contents:
+## Technologies
 
+* Flutter
+* Dart
+* Provider
+* HTTP package
+* Android Emulator
+* Git & GitHub
 
+## Learning Outcomes
 
-\- Technical learning diary
+During this project I learned:
 
-\- Course exercises
+* Flutter application architecture
+* State management with Provider
+* Asynchronous programming with async/await
+* REST API integration
+* Unit and widget testing
+* Git and GitHub workflow
+* Mobile application deployment concepts
 
-\- Mobile app implementation
+## Repository Contents
 
-\- Git progress history
-
-
-
-\##Final application requirements:
-
-
-
-\- Two screens
-
-\- API/data source
-
-\- State management
-
-\- Loading and error states
-
-\- User input
-
-\- Platform-specific feature
-
-\- Unit tests
-
-\- Widget tests
-
-
-
-\##Technologies
-
-
-
-\- Flutter
-
-\- Dart
-
-\- Provider (state management)
-
-\- HTTP package
-
-\- Android Emulator
-
-\- Git \& GitHub
-
+* Technical learning diary
+* Course exercises
+* Flutter application source code
+* Project documentation
+* Git history and progress tracking
